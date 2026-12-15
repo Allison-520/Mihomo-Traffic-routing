@@ -22,7 +22,7 @@ const ENABLE_BT_DIRECT = true;                                 // true：BT/PT �
 const MIXED_PORT = null;                                       // null：保留原配置/客户端端口（缺失时默认 7890）；填数字则强制覆写
 const ALLOW_LAN = null;                                        // null：保留原配置/客户端设置（缺失时默认 false）；填 true/false 强制覆写
 const IPV6 = false;                                            // 全局与 DNS IPv6 开关；若本地网络与机场均需 IPv6 可改为 true
-const DNS_LISTEN = "127.0.0.1:10535";                           // DNS 监听地址；如需局域网共享 DNS 可改为 "0.0.0.0:1053"
+const DNS_LISTEN = "127.0.0.1:10535";                           // DNS 监听地址；如需局域网共享 DNS 可改为 "0.0.0.0:10535"
 const LOG_LEVEL = "error";                                     // 排错时可临时改为 "warning" 或 "info"
 const MANAGE_TUN = false;                                      // false：TUN 完全交给 FlClash 界面管理（推荐）；true：由脚本写入 tun 参数
 const STRICT_ROUTE = false;                                    // 仅 MANAGE_TUN = true 时生效；Windows 若严格防 DNS 泄露可改为 true
