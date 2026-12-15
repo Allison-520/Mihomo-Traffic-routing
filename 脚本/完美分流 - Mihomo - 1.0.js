@@ -27,7 +27,7 @@ const LOG_LEVEL = "error";                                     // 排错时可�
 const MANAGE_TUN = false;                                      // false：TUN 完全交给 FlClash 界面管理（推荐）；true：由脚本写入 tun 参数
 const STRICT_ROUTE = false;                                    // 仅 MANAGE_TUN = true 时生效；Windows 若严格防 DNS 泄露可改为 true
 const BLOCK_QUIC = false;                                      // 默认关闭；若机场不支持 UDP 导致视频卡顿，改为 true（仅拦截海外流媒体/AI QUIC，不伤国内）
-const FIND_PROCESS_MODE = "always";                            // 进程直连依赖此项；安卓若改用 FlClash“访问控制”分应用代理，可改为 "off" 更省电
+const FIND_PROCESS_MODE = "off";                            // 进程直连依赖此项；安卓若改用 FlClash“访问控制”分应用代理，可改为 "off" 更省电
 const FILTER_INFO_NODES = true;                                // true：清理机场官网/续费/流量/假地址占位节点；若怀疑误删奇葩命名节点，改为 false 一键放行
 const EXCLUDE_HIGH_MULT_IN_PROVIDER_AUTO = true;               // 代理集合模式下，优先测速 <=1x 节点，若该地区全为高倍率则自动降级兜底到全量测速
 const PREWARM_PROVIDER_FALLBACK = false;                       // false（默认省电）：代理集合双层组按需测速(lazy:true)；true：重载即预探测，消除全高倍首包 REJECT
